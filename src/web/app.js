@@ -14,6 +14,7 @@
   const toastEl = document.querySelector(".toast");
   const lightbox = document.querySelector(".lightbox");
   const lightboxImg = lightbox.querySelector("img");
+  const lightboxCaption = lightbox.querySelector("figcaption");
 
   /* ---------- 画面サイズ（vw/vh の代わり） ----------
      WebKitGTK は拡大率(ズーム)を変えると vw/vh の計算がずれるため、
@@ -92,8 +93,10 @@
 
   /* ---------- 写真の拡大 ---------- */
   function openLightbox(img) {
+    const caption = img.closest("figure")?.querySelector("figcaption");
     lightboxImg.src = img.src;
     lightboxImg.alt = img.alt;
+    lightboxCaption.textContent = caption ? caption.textContent.trim() : "";
     lightbox.hidden = false;
   }
   function closeLightbox() {

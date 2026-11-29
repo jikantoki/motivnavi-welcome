@@ -52,7 +52,8 @@
           </svg>
           <span class="tile-text">
             <span class="tile-label"
-              >Bluetoothで音声を<br />再生する・通話をする</span
+              >Bluetoothで音声を<br /><span class="nowrap">再生する・</span
+              ><wbr /><span class="nowrap">通話をする</span></span
             >
             <span class="tile-kind">Mediablueを起動</span>
           </span>
@@ -90,6 +91,21 @@
           <span class="tile-text">
             <span class="tile-label">カーナビ向けに<br />画面を設定する</span>
             <span class="tile-kind">Screentweaksを起動</span>
+          </span>
+        </button>
+        <button class="tile" data-launch="surface-driver">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="4" y="3" width="16" height="18" rx="2" />
+            <path d="M12 6.5v7M9 10.5l3 3 3-3M9 17.5h6" />
+          </svg>
+          <span class="tile-text">
+            <span class="tile-label"
+              ><span class="nowrap">Surface向け</span><wbr /><span
+                class="nowrap"
+                >ドライバーを</span
+              ><br />インストールする</span
+            >
+            <span class="tile-kind">Surface Driver Installerを起動</span>
           </span>
         </button>
         <button class="tile" data-launch="homepage">
@@ -261,6 +277,15 @@
           </li>
           <li><b>Motivnavi Plymouth</b><span>起動画面</span></li>
           <li>
+            <b>Motivnavi Screentweaks</b
+            ><span>カーナビ向けの画面設定ツール</span>
+          </li>
+          <li>
+            <b>Surface Driver Installer</b
+            ><span>Surface向けドライバー（linux-surface）の導入ツール</span>
+          </li>
+          <li><b>Motivnavi Splash</b><span>ログイン時のスプラッシュ画面</span></li>
+          <li>
             <b>Motivnavi Updater</b
             ><span>Motivnavi OS独自アプリのアップデート</span>
           </li>
@@ -365,8 +390,19 @@
               MediablueでスマホからのBluetooth再生を表示。
             </figcaption>
           </figure>
+          <figure class="photo-mount">
+            <img
+              src="images/car-mount.jpg"
+              alt="ダッシュボードの上にタブレットホルダーを取り付け、タブレットを固定している様子"
+              data-zoom
+              draggable="false"
+            />
+            <figcaption>
+              ダッシュボードにタブレットホルダーで固定した例。
+            </figcaption>
+          </figure>
         </div>
-        <p class="hint">写真をタップすると大きく表示できます。</p>
+        <p class="hint">写真をタップすると、写真全体を大きく表示できます。</p>
 
         <ol class="steps">
           <li>
@@ -473,7 +509,17 @@
     </section>
 
     <!-- 写真拡大表示 -->
-    <div class="lightbox" hidden><img alt="" /></div>
+    <div class="lightbox" hidden>
+      <button class="lightbox-close" aria-label="閉じる">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" /></svg
+        >閉じる
+      </button>
+      <figure class="lightbox-figure">
+        <img alt="" />
+        <figcaption></figcaption>
+      </figure>
+    </div>
     <!-- 通知 -->
     <div class="toast" role="status" aria-live="polite"></div>
 

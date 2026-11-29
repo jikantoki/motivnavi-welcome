@@ -47,7 +47,7 @@ install -d "${ROOT}/usr/share/doc/${PKG}"
 cat > "${ROOT}/usr/share/doc/${PKG}/copyright" <<'EOF'
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: motivnavi
-Upstream-Contact: エノキ電気 / ENOKI ELECTRONICS <https://enoki.xyz>
+Upstream-Contact: エノキ電気 / ENOKI ELECTRONICS <info@enoki.xyz>
 
 Files: *
 Copyright: 2026 エノキ電気 / ENOKI ELECTRONICS
@@ -67,12 +67,13 @@ Installed-Size: ${SIZE_KB}
 Depends: python3 (>= 3.8), python3-gi, gir1.2-gtk-3.0, gir1.2-webkit2-4.1 | gir1.2-webkit2-4.0 | gir1.2-webkit-6.0
 Recommends: fonts-noto-cjk
 Suggests: chromium
-Maintainer: エノキ電気 <https://enoki.xyz>
+Maintainer: エノキ電気 <info@enoki.xyz>
 Homepage: https://motivnavi.enoki.xyz/
 Description: Motivnavi OSへようこそ
  Motivnavi OSのウェルカムアプリです。OSの紹介、タブレットの車への
  設置方法を表示し、Linux Auto (Android Auto)、Mediablue (Bluetooth)、
  Castify (インターネットラジオ)、Motivnavi Screentweaks (画面設定)、
+ Surface Driver Installer (Surface向けドライバー)、
  Motivnavi Updater を起動できます。
 EOF
 

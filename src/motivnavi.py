@@ -45,6 +45,10 @@ ACTIONS = {
         "name": "Motivnavi Screentweaks",
         "cmd": ["motivnavi-screentweaks"],
     },
+    "surface-driver": {
+        "name": "Surface Driver Installer",
+        "cmd": ["surface-driver-installer"],
+    },
     "homepage": {
         "name": "Motivnavi OS公式ホームページ",
         "cmd": [CHROMIUM, "--app=https://motivnavi.enoki.xyz/", "--no-first-run"],
@@ -351,7 +355,10 @@ class WelcomeApp(Gtk.Application):
 
 
 def main():
-    GLib.set_prgname("motivnavi")
+    # Wayland の app_id（GTK3 ではプログラム名がそのまま使われる）と X11 の WM_CLASS を
+    # .desktop ファイル名（xyz.enoki.motivnavi.desktop）にそろえる。
+    # ずれていると KDE がアプリを特定できず、タイトルバーやタスクバーのアイコンが「W」になる。
+    GLib.set_prgname(APP_ID)
     app = WelcomeApp()
     return app.run(sys.argv)
 

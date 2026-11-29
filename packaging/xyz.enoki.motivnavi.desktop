@@ -11,5 +11,5 @@ Terminal=false
 Categories=Utility;System;
 Keywords=Motivnavi;Welcome;ようこそ;カーナビ;Android Auto;Bluetooth;ラジオ;
 StartupNotify=true
-StartupWMClass=motivnavi
+StartupWMClass=xyz.enoki.motivnavi
 SingleMainWindow=true
