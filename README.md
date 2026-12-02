@@ -14,13 +14,13 @@ motivnavi                       # 起動（アプリメニューの「Motivnavi 
 
 ## 構成
 
-| パス | 内容 |
-|---|---|
-| `src/motivnavi.py` | Python本体（GTK + WebKitGTKでウィンドウを表示） |
-| `src/web/` | 画面（HTML / CSS / JS / 画像） |
-| `packaging/` | 起動コマンド、.desktopファイル、アイコン（16〜512px） |
-| `VERSION` | バージョン番号（debのVersionに使われます） |
-| `build-deb.sh` | debのビルドスクリプト（dpkg-debのみ使用）。出力先は `dist/motivnavi.deb` |
+| パス               | 内容                                                                     |
+| ------------------ | ------------------------------------------------------------------------ |
+| `src/motivnavi.py` | Python本体（GTK + WebKitGTKでウィンドウを表示）                          |
+| `src/web/`         | 画面（HTML / CSS / JS / 画像）                                           |
+| `packaging/`       | 起動コマンド、.desktopファイル、アイコン（16〜512px）                    |
+| `VERSION`          | バージョン番号（debのVersionに使われます）                               |
+| `build-deb.sh`     | debのビルドスクリプト（dpkg-debのみ使用）。出力先は `dist/motivnavi.deb` |
 
 インストール先：`/usr/bin/motivnavi`、`/usr/share/motivnavi/`、`/usr/share/applications/xyz.enoki.motivnavi.desktop`
 
@@ -28,16 +28,16 @@ motivnavi                       # 起動（アプリメニューの「Motivnavi 
 
 `src/motivnavi.py` の `ACTIONS` に登録されたコマンドだけを実行します（8種類）。画面側からは操作IDだけが送られるので、任意のコマンドが実行されることはありません。
 
-| ボタン | コマンド |
-|---|---|
-| Android Autoを使う | `linux-auto` |
-| Bluetoothで音声を再生する・通話をする | `mediablue` |
-| インターネットラジオを聞く | `/snap/bin/chromium --app=https://castify.enoki.xyz/ --no-first-run` |
-| カーナビ向けに画面を設定する | `motivnavi-screentweaks` |
-| Surface向けドライバーをインストールする | `surface-driver-installer` |
-| Motivnavi OS公式ホームページ | `/snap/bin/chromium --app=https://motivnavi.enoki.xyz/ --no-first-run` |
-| 製作者情報 → ホームページを開く | `/snap/bin/chromium --app=https://enoki.xyz/ --no-first-run` |
-| アップデートを確認 | `motivnavi-updater` |
+| ボタン                                  | コマンド                                                     |
+| --------------------------------------- | ------------------------------------------------------------ |
+| Android Autoを使う                      | `linux-auto`                                                 |
+| Bluetoothで音声を再生する・通話をする   | `mediablue`                                                  |
+| インターネットラジオを聞く              | `chromium --app=https://castify.enoki.xyz/ --no-first-run`   |
+| カーナビ向けに画面を設定する            | `motivnavi-screentweaks`                                     |
+| Surface向けドライバーをインストールする | `surface-driver-installer`                                   |
+| Motivnavi OS公式ホームページ            | `chromium --app=https://motivnavi.enoki.xyz/ --no-first-run` |
+| 製作者情報 → ホームページを開く         | `chromium --app=https://enoki.xyz/ --no-first-run`           |
+| アップデートを確認                      | `motivnavi-updater`                                          |
 
 コマンドが見つからない場合は、画面下にエラーメッセージを表示します。同じボタンを3秒以内に連打しても、二重には起動しません。
 

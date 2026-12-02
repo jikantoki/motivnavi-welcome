@@ -25,7 +25,7 @@ APP_TITLE = "Motivnavi OSへようこそ"
 BASE_DIR = os.path.dirname(os.path.realpath(__file__))
 WEB_DIR = os.path.join(BASE_DIR, "web")
 VERSION_FILE = os.path.join(BASE_DIR, "VERSION")
-CHROMIUM = "/snap/bin/chromium"
+CHROMIUM = "chromium"
 
 # 画面から起動できるもの（許可リスト）
 ACTIONS = {
