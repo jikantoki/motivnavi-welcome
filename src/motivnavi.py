@@ -41,6 +41,10 @@ ACTIONS = {
         "name": "Castify",
         "cmd": [CHROMIUM, "--app=https://castify.enoki.xyz/", "--no-first-run"],
     },
+    "cast": {
+        "name": "Motivnavi Cast",
+        "cmd": ["motivnavi-cast"],
+    },
     "screentweaks": {
         "name": "Motivnavi Screentweaks",
         "cmd": ["motivnavi-screentweaks"],
@@ -60,6 +64,18 @@ ACTIONS = {
     "updater": {
         "name": "Motivnavi Updater",
         "cmd": ["motivnavi-updater"],
+    },
+    "x": {
+        "name": "製作者のX",
+        "cmd": [CHROMIUM, "--app=https://x.com/jikantoki", "--no-first-run"],
+    },
+    "github": {
+        "name": "製作者のGitHub",
+        "cmd": [CHROMIUM, "--app=https://github.com/jikantoki", "--no-first-run"],
+    },
+    "caramel": {
+        "name": "Caramel OSホームページ",
+        "cmd": [CHROMIUM, "--app=https://caramelos.xyz/", "--no-first-run"],
     },
 }
 

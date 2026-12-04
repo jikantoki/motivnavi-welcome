@@ -70,6 +70,18 @@
             <span class="tile-kind">Castifyを起動</span>
           </span>
         </button>
+        <button class="tile tile-app" data-launch="cast">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M2.5 8V6.5a2 2 0 0 1 2-2h15a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-6" />
+            <path d="M2.5 12a7.5 7.5 0 0 1 7.5 7.5M2.5 15.8a3.7 3.7 0 0 1 3.7 3.7" />
+            <path d="M2.5 19.5h.01" />
+            <path d="M13 9v5l4-2.5z" />
+          </svg>
+          <span class="tile-text">
+            <span class="tile-label">YouTubeを見る・<br /><span class="nowrap">スマホを映す</span></span>
+            <span class="tile-kind">Motivnavi Castを起動</span>
+          </span>
+        </button>
         <button class="tile" data-open="install">
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <rect x="3" y="6" width="18" height="12" rx="1.8" />
@@ -108,6 +120,28 @@
             <span class="tile-kind">Surface Driver Installerを起動</span>
           </span>
         </button>
+        <button class="tile" data-launch="updater">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M19.5 12a7.5 7.5 0 0 1-13.1 5M4.5 12a7.5 7.5 0 0 1 13.1-5"
+            />
+            <path d="M17.8 3.5v3.7h-3.7M6.2 20.5v-3.7h3.7" />
+          </svg>
+          <span class="tile-text">
+            <span class="tile-label">アップデートを<br />確認</span>
+            <span class="tile-kind">Updaterを起動</span>
+          </span>
+        </button>
+        <button class="tile" data-open="faq">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M9.4 9.2a2.7 2.7 0 0 1 5.2 1c0 1.8-2.6 2.3-2.6 3.8M12 17.2v.01" />
+          </svg>
+          <span class="tile-text">
+            <span class="tile-label">よくある質問・<br />既知の不具合</span>
+            <span class="tile-kind">ページを見る</span>
+          </span>
+        </button>
         <button class="tile" data-launch="homepage">
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <circle cx="12" cy="12" r="9" />
@@ -132,18 +166,6 @@
             <span class="tile-kind">ページを見る</span>
           </span>
         </button>
-        <button class="tile" data-launch="updater">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path
-              d="M19.5 12a7.5 7.5 0 0 1-13.1 5M4.5 12a7.5 7.5 0 0 1 13.1-5"
-            />
-            <path d="M17.8 3.5v3.7h-3.7M6.2 20.5v-3.7h3.7" />
-          </svg>
-          <span class="tile-text">
-            <span class="tile-label">アップデートを<br />確認</span>
-            <span class="tile-kind">Updaterを起動</span>
-          </span>
-        </button>
       </nav>
     </section>
 
@@ -164,7 +186,7 @@
             Motivnavi OSは、家で使われずに眠っている中古の2 in
             1タブレットを、<strong>カーナビとしてよみがえらせる</strong>ためのLinuxベースのOSです。
             Android
-            Auto、Bluetoothオーディオ、インターネットラジオ、日本語のタッチ入力など、車の中で欲しい機能を最初から使える状態でまとめています。
+            Auto、Bluetoothオーディオ、インターネットラジオ、YouTubeのキャスト、日本語のタッチ入力など、車の中で欲しい機能を最初から使える状態でまとめています。
             開発はエノキ電気です。
           </p>
         </div>
@@ -216,6 +238,28 @@
               日本語入力に対応したスクリーンキーボードを標準搭載。かな漢字変換や英語入力、通常のキーボード入力にも対応しています。
             </p>
           </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2.5" y="6" width="7" height="13" rx="1.5" />
+              <rect x="12.5" y="4" width="9" height="13" rx="1.5" />
+              <path d="M15 21h4M17 17v4M9.5 11.5h2M10.5 10l1.5 1.5-1.5 1.5" />
+            </svg>
+            <h4>スマホ画面のミラーリング</h4>
+            <p>
+              「Motivnavi Cast」で、スマホの画面をタブレットに映して操作できます。もちろんタッチ操作にも対応しています。Android限定で、USBデバッグもしくはWi-Fiデバッグが必要です。
+            </p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2.5 8V6.5a2 2 0 0 1 2-2h15a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-6" />
+              <path d="M2.5 12a7.5 7.5 0 0 1 7.5 7.5M2.5 15.8a3.7 3.7 0 0 1 3.7 3.7" />
+              <path d="M13 9v5l4-2.5z" />
+            </svg>
+            <h4>YouTubeのキャスト</h4>
+            <p>
+              「Motivnavi Cast」にはYouTube Castクライアントが入っていて、スマホで操作しながら大画面でYouTubeを楽しめます。
+            </p>
+          </article>
         </div>
 
         <h3 class="section-title">車で使うための工夫</h3>
@@ -224,6 +268,9 @@
             <h4>充電中は画面をつけっぱなし</h4>
             <p>
               充電中は画面が消えません。充電していないときはすぐに画面を暗くし、短い時間でスリープに入ります。
+            </p>
+            <p>
+              同梱の「スクリーン設定」でカーナビモードにすると、電源が切れて（エンジンを切って）から3秒でスリープします。
             </p>
           </article>
           <article class="feature feature-sm">
@@ -261,6 +308,28 @@
           </article>
         </div>
 
+        <h3 class="section-title">そのほかの便利な機能</h3>
+        <div class="feature-grid">
+          <article class="feature feature-sm">
+            <h4>アップデートはワンクリック</h4>
+            <p>
+              Motivnavi OS独自のアプリは、「Motivnavi Updater」でワンクリックでアップデートできます。
+            </p>
+          </article>
+          <article class="feature feature-sm">
+            <h4>Surface用ドライバーもワンクリック</h4>
+            <p>
+              「Surface Driver Installer」で、Surfaceシリーズ向けのドライバー（linux-surface）をワンクリックでインストールできます。
+            </p>
+          </article>
+          <article class="feature feature-sm">
+            <h4>KDE Connectでスマホ連携</h4>
+            <p>
+              「KDE Connect」を使うと、Windowsのようにスマホとタブレットをリンクできます。
+            </p>
+          </article>
+        </div>
+
         <h3 class="section-title">同梱アプリ</h3>
         <ul class="app-list">
           <li>
@@ -272,8 +341,12 @@
           </li>
           <li><b>Castify</b><span>インターネットラジオプレイヤー</span></li>
           <li>
-            <b>Fcitx5 OSK Ja</b
-            ><span>日本語タッチキーボード（外部プロジェクト）</span>
+            <b>Motivnavi Cast</b
+            ><span>YouTubeキャストの受信とスマホ画面のミラーリング</span>
+          </li>
+          <li>
+            <b>Fcitx5 Osk Ja</b
+            ><span>日本語タッチキーボード（fcitx5-oskの日本語向け派生版）</span>
           </li>
           <li><b>Motivnavi Plymouth</b><span>起動画面</span></li>
           <li>
@@ -288,6 +361,14 @@
           <li>
             <b>Motivnavi Updater</b
             ><span>Motivnavi OS独自アプリのアップデート</span>
+          </li>
+          <li>
+            <b>Motivnavi Penguins Eggs</b
+            ><span>インストール画面とインストール用スクリプト</span>
+          </li>
+          <li>
+            <b>Motivnavi OSへようこそ</b
+            ><span>このアプリ。Motivnavi OSの全てがわかるスタートアプリ</span>
           </li>
         </ul>
 
@@ -304,13 +385,13 @@
             <tbody>
               <tr>
                 <th>検証端末</th>
-                <td>Lenovo ThinkPad Helix (2015)</td>
+                <td>Lenovo ThinkPad Helix Ultrabook (2015)</td>
                 <td>Fujitsu Q506</td>
               </tr>
               <tr>
                 <th>CPU</th>
-                <td>Intel Core M-5Y71</td>
-                <td>Intel Atom x5-Z8500</td>
+                <td>Intel Core M-5Y71<br /><small>1.2GHz 2コア4スレッド</small></td>
+                <td>Intel Atom x5-Z8500<br /><small>1.4GHz 4コア4スレッド</small></td>
               </tr>
               <tr>
                 <th>メモリ</th>
@@ -319,12 +400,12 @@
                     >ブラウザやWaydroidを多用するなら8GB以上</small
                   >
                 </td>
-                <td>4GB以上</td>
+                <td>2GB以上</td>
               </tr>
               <tr>
                 <th>ストレージ</th>
                 <td>SSD 64GB以上</td>
-                <td>eMMC 64GB以上</td>
+                <td>eMMC 16GB以上</td>
               </tr>
             </tbody>
           </table>
@@ -393,18 +474,53 @@
           <figure class="photo-mount">
             <img
               src="images/car-mount.jpg"
-              alt="ダッシュボードの上にタブレットホルダーを取り付け、タブレットを固定している様子"
+              alt="車内で、ホルダーを使ってタブレットを2DINナビの前に被せるように取り付けている様子"
               data-zoom
               draggable="false"
             />
             <figcaption>
-              ダッシュボードにタブレットホルダーで固定した例。
+              使わなくなった2DINナビの上に被せて設置。前方の視界を妨げません。
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="images/car-youtube-cast.jpg"
+              alt="夕方の車内で、タブレットにMotivnavi CastでスマホからキャストしたYouTube動画を表示している様子"
+              data-zoom
+              draggable="false"
+            />
+            <figcaption>
+              Motivnavi CastでYouTubeをキャスト。スマホで操作しながら大画面で。
             </figcaption>
           </figure>
         </div>
         <p class="hint">写真をタップすると、写真全体を大きく表示できます。</p>
 
         <ol class="steps">
+          <li>
+            <span class="step-icon"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="4" y="5" width="16" height="10" rx="1.5" />
+                <path d="M7 19h10M9 15v4M15 15v4" /></svg></span>
+            <div>
+              <h4>設置場所</h4>
+              <p>
+                タブレットは大きく、ダッシュボードの上に置くと運転中の視界を悪くします。ダッシュボードの上には置かず、どうせ使わなくなる2DINナビの上に被せるように取り付けてください。
+              </p>
+            </div>
+          </li>
+          <li class="step-warn">
+            <span class="step-icon"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4l9 16H3z" />
+                <path d="M12 9.5l4 7H8z" /></svg></span>
+            <div>
+              <h4>ハザードボタンに注意</h4>
+              <p>
+                2DINナビの上に被せる際は、タブレットやホルダーがハザードボタンに干渉しないように注意してください。いざという時にすぐ押せる状態にしておきましょう。
+              </p>
+            </div>
+          </li>
           <li>
             <span class="step-icon"
               ><svg viewBox="0 0 24 24" aria-hidden="true">
@@ -469,6 +585,200 @@
       </div>
     </section>
 
+    <!-- ======================= 困ったときは ======================= -->
+    <section class="view" data-view="faq">
+      <div class="topbar">
+        <button class="back" data-back aria-label="もどる">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15 5l-7 7 7 7" /></svg>もどる
+        </button>
+        <h2>よくある質問・既知の不具合</h2>
+      </div>
+
+      <div class="page">
+        <h3 class="section-title">よくある質問</h3>
+        <div class="qa-list">
+          <article class="qa">
+            <h4><span class="qa-q">Q</span>Armのタブレット（Surface Pro Xなど）では動きますか？</h4>
+            <div class="qa-a">
+              <p>Armは現時点では対応していません。64ビット対応のx86 CPUを搭載したパソコンが必要です。</p>
+              <p>ただ、Armで動くLinux OSをご自身でインストールして頂き、Linux AutoやMediablue等の各種カーナビ向けアプリをGitHubからダウンロードしてご利用いただくことは可能です。</p>
+            </div>
+          </article>
+          <article class="qa">
+            <h4><span class="qa-q">Q</span>メモリ2GBの端末でも動きますか？</h4>
+            <div class="qa-a">
+              <p>起動するだけであれば一応動きます。ただ、絶対に快適ではないです。</p>
+            </div>
+          </article>
+          <article class="qa">
+            <h4><span class="qa-q">Q</span>Androidアプリは動きますか？</h4>
+            <div class="qa-a">
+              <p>Motivnavi OS単体ではAndroidアプリを動かす機能はありませんが、別途Waydroidをインストールして頂くことでAndroidアプリも利用できるようになります。</p>
+            </div>
+          </article>
+          <article class="qa">
+            <h4><span class="qa-q">Q</span>Apple CarPlayには対応していますか？</h4>
+            <div class="qa-a">
+              <p>現時点ではApple CarPlayには対応しておらず、Android Autoのみの対応となっています。これは製作者の環境にApple端末がなく、動作確認が取れないからです。</p>
+            </div>
+          </article>
+          <article class="qa">
+            <h4><span class="qa-q">Q</span>Android Autoの接続方法を教えてください</h4>
+            <div class="qa-a">
+              <ol class="qa-steps">
+                <li>Linux Autoを開き、初回起動であればワンクリックインストールを実行します。</li>
+                <li>Android Autoを実行できるAndroid端末を用意し、Android Auto設定を開きます。</li>
+                <li>Android Autoアプリのバージョン情報を連打し、開発者モードに入ります。</li>
+                <li>Android Autoアプリの右上のメニューを開き、ヘッドユニットサーバーを起動します。</li>
+                <li>Android端末側でWi-Fiテザリングを開始し、Motivnavi OS端末を接続します。</li>
+                <li>Linux Autoの接続開始を押します。</li>
+              </ol>
+              <p>また、USBで利用する場合はヘッドユニットサーバーの起動やWi-Fiテザリングの必要はございません。</p>
+            </div>
+          </article>
+          <article class="qa">
+            <h4><span class="qa-q">Q</span>なぜMotivnavi LinuxではなくMotivnavi OSという名称なのでしょうか？</h4>
+            <div class="qa-a">
+              <p>今までの車載向けLinux端末は、必要最低限の機能しかなかったりUIがダサかったり痒い所に手が届かなかったりと、製作者にとって使いにくいものばかりでした。</p>
+              <p>Motivnavi OSはそれらのLinuxカーナビとは一線を画す新しいプロジェクトという意味を込めて、Motivnavi OSという名称になりました。</p>
+            </div>
+          </article>
+          <article class="qa">
+            <h4><span class="qa-q">Q</span>Surface Goには対応していますか？</h4>
+            <div class="qa-a">
+              <p>はい、Surface Goでもご利用いただけます。</p>
+            </div>
+          </article>
+          <article class="qa">
+            <h4><span class="qa-q">Q</span>1280x720のディスプレイで各項目が大きすぎます。どうすればいいでしょうか？</h4>
+            <div class="qa-a">
+              <p>Motivnavi OSは、予め1920x1080かつ11インチの画面で運転しながら快適に操作できることを前提に開発しています。</p>
+              <p>デフォルトでは画面の倍率が150%になっているため、1280x720の画面では拡大率を100%にしてご利用ください。</p>
+            </div>
+          </article>
+          <article class="qa">
+            <h4><span class="qa-q">Q</span>Android Autoが接続できません。何故でしょうか？</h4>
+            <div class="qa-a">
+              <p>以下を試してみてください。</p>
+              <p class="qa-sub">USBの場合</p>
+              <ul class="qa-check">
+                <li>USBデバッグが有効になっているか</li>
+                <li>USBケーブルがデータ通信に対応しているか</li>
+              </ul>
+              <p class="qa-sub">Wi-Fiの場合</p>
+              <ul class="qa-check">
+                <li>スマホからテザリングして、そのWi-Fiに接続しているか</li>
+                <li>Android Autoの開発者オプションからヘッドユニットサーバーを起動しているか</li>
+              </ul>
+              <p>それでもつながらない場合は、スマホ側のAndroidバージョンを添えて製作者までご連絡ください。</p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="section-title">既知の不具合</h3>
+        <div class="issue-list">
+          <article class="issue issue-todo">
+            <div class="issue-head">
+              <h4>ロック画面でタッチスクリーンキーボードが使えない</h4>
+              <span class="issue-status">今後修正予定</span>
+            </div>
+            <div class="issue-body">
+              <p>タッチスクリーンのみの環境でログイン時のパスワード入力が必要になると、パスワードを入力できずにログインできなくなります（詰みます）。</p>
+            </div>
+          </article>
+          <article class="issue issue-todo">
+            <div class="issue-head">
+              <h4>インストーラーでタッチスクリーンキーボードが表示されない</h4>
+              <span class="issue-status">次リリースで修正</span>
+            </div>
+            <div class="issue-body">
+              <p>この不具合は次のリリースで修正されます。</p>
+            </div>
+          </article>
+          <article class="issue issue-todo">
+            <div class="issue-head">
+              <h4>画面の縦横固定がデフォルトで設定されていない</h4>
+              <span class="issue-status">今後修正予定</span>
+            </div>
+            <div class="issue-body">
+              <p>この不具合は今後のリリースで修正予定です。</p>
+            </div>
+          </article>
+          <article class="issue issue-todo">
+            <div class="issue-head">
+              <h4>画面の3秒スリープが初期設定でできない</h4>
+              <span class="issue-status">今後修正予定</span>
+            </div>
+            <div class="issue-body">
+              <p>この不具合は今後のリリースで修正予定です。</p>
+            </div>
+          </article>
+          <article class="issue issue-wontfix">
+            <div class="issue-head">
+              <h4>Fujitsu Q506にて、5分ほど音楽を再生するとビープ音が鳴る</h4>
+              <span class="issue-status">修正予定なし</span>
+            </div>
+            <div class="issue-body">
+              <p>この不具合はFujitsu QシリーズとLinux OSの相性によって引き起こされるため、私には直す術がありません。</p>
+              <p>解決策としては、内蔵スピーカーや内蔵3.5mmジャックでは音声を再生せず、USB-DACまたはBluetooth経由で音楽を再生してください。</p>
+            </div>
+          </article>
+          <article class="issue issue-fixed">
+            <div class="issue-head">
+              <h4>タッチスクリーンキーボードがUSキーで表示される</h4>
+              <span class="issue-status">修正済み</span>
+            </div>
+            <div class="issue-body">
+              <p>この不具合はバージョン1.11で修正されました。</p>
+            </div>
+          </article>
+          <article class="issue issue-fixed">
+            <div class="issue-head">
+              <h4>タッチスクリーンキーボードの一部の文字が豆腐になる</h4>
+              <span class="issue-status">修正済み</span>
+            </div>
+            <div class="issue-body">
+              <p>この不具合はバージョン1.11で修正されました。</p>
+            </div>
+          </article>
+          <article class="issue issue-fixed">
+            <div class="issue-head">
+              <h4>ライブイメージをシステムにインストールする時のみ、物理キーボードが必要</h4>
+              <span class="issue-status">修正済み</span>
+            </div>
+            <div class="issue-body">
+              <p>この不具合はバージョン1.1で修正されました。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="help-box">
+          <p>
+            ここにない質問や不具合などがあれば、製作者までお気軽にご連絡ください。最新の情報は公式ホームページでも確認できます。
+          </p>
+          <div class="cta-row">
+            <button class="cta" data-open="maker">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4.5 20a7.5 7.5 0 0 1 15 0" />
+              </svg>
+              製作者情報を見る
+            </button>
+            <button class="cta cta-sub" data-launch="homepage">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path
+                  d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"
+                />
+              </svg>
+              公式ホームページを開く
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ======================= 製作者情報 ======================= -->
     <section class="view" data-view="maker">
       <div class="topbar">
@@ -491,16 +801,60 @@
             <p class="eyebrow">DEVELOPED BY</p>
             <h3 class="maker-name">エノキ電気</h3>
             <p class="maker-en">ENOKI ELECTRONICS</p>
-            <button class="cta" data-launch="enoki">
+            <p class="maker-msg">何かあればお気軽にご連絡ください。</p>
+            <div class="maker-links">
+              <button class="cta" data-launch="enoki">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path
+                    d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"
+                  />
+                </svg>
+                エノキ電気のホームページを開く
+              </button>
+              <button class="cta cta-sub" data-launch="x">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 4h4.5L20 20h-4.5z" />
+                  <path d="M19.5 4l-6.3 7M10.8 13L4.5 20" />
+                </svg>
+                X（@jikantoki）
+              </button>
+              <button class="cta cta-sub" data-launch="github">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                  />
+                </svg>
+                GitHub（jikantoki）
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="maker-sub">
+          <section class="maker-box">
+            <h3 class="section-title">制作協力者</h3>
+            <ul class="contrib-list">
+              <li><b>マキマキ</b><span>試供品提供・ネットワークエンジニア</span></li>
+              <li><b>ねるる</b><span>グラフィカルデザイナー</span></li>
+              <li><b>Mania the Gamer</b><span>ベータテスター</span></li>
+            </ul>
+          </section>
+          <section class="maker-box">
+            <h3 class="section-title">関連プロジェクト</h3>
+            <ul class="contrib-list">
+              <li><b>Caramel OS</b><span>美味しくて可愛いOS（製作者：エノキ電気）</span></li>
+            </ul>
+            <button class="cta cta-sub" data-launch="caramel">
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <circle cx="12" cy="12" r="9" />
                 <path
                   d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"
                 />
               </svg>
-              エノキ電気のホームページを開く
+              Caramel OSのホームページを開く
             </button>
-          </div>
+          </section>
         </div>
         <p class="copyright">
           Motivnavi OS © 2026 エノキ電気<span class="version"></span>
