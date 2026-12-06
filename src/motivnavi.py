@@ -45,6 +45,10 @@ ACTIONS = {
         "name": "Motivnavi Cast",
         "cmd": ["motivnavi-cast"],
     },
+    "radar": {
+        "name": "レー探",
+        "cmd": ["linux-radar"],
+    },
     "screentweaks": {
         "name": "Motivnavi Screentweaks",
         "cmd": ["motivnavi-screentweaks"],

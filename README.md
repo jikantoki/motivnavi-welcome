@@ -1,6 +1,6 @@
 # Motivnavi OSへようこそ（motivnavi）
 
-Motivnavi OSのウェルカムアプリです。OSの紹介、タブレットを車に設置する方法、よくある質問・既知の不具合、製作者情報を表示します。また、Linux Auto・Mediablue・Castify・Motivnavi Cast・Motivnavi Screentweaks・Surface Driver Installer・Motivnavi Updaterを起動できます。
+Motivnavi OSのウェルカムアプリです。OSの紹介、タブレットを車に設置する方法、スマホのGPSを使う方法（Motivnavi Link）、よくある質問・既知の不具合、製作者情報を表示します。また、Linux Auto・Mediablue・Castify・Motivnavi Cast・レー探・Motivnavi Screentweaks・Surface Driver Installer・Motivnavi Updaterを起動できます。
 
 紹介ページ：<https://motivnavi.enoki.xyz/welcome/>
 
@@ -28,16 +28,17 @@ motivnavi                       # 起動（アプリメニューの「Motivnavi 
 
 ## ボタンと実行されるコマンド
 
-`src/motivnavi.py` の `ACTIONS` に登録されたコマンドだけを実行します（12種類）。画面側からは操作IDだけが送られるので、任意のコマンドが実行されることはありません。
+`src/motivnavi.py` の `ACTIONS` に登録されたコマンドだけを実行します（13種類）。画面側からは操作IDだけが送られるので、任意のコマンドが実行されることはありません。
 
 | ボタン                                  | コマンド                                                     |
 | --------------------------------------- | ------------------------------------------------------------ |
 | Android Autoを使う                      | `linux-auto`                                                 |
-| Bluetoothで音声を再生する・通話をする   | `mediablue`                                                  |
+| Bluetoothで音楽・通話   | `mediablue`                                                  |
 | インターネットラジオを聞く              | `chromium --app=https://castify.enoki.xyz/ --no-first-run`   |
 | YouTubeを見る・スマホを映す             | `motivnavi-cast`                                             |
+| オービス警報を使う（スマホのGPSを使う → レー探を開く も同じ） | `linux-radar`                                  |
 | カーナビ向けに画面を設定する            | `motivnavi-screentweaks`                                     |
-| Surface向けドライバーをインストールする | `surface-driver-installer`                                   |
+| Surface用のドライバーを入れる | `surface-driver-installer`                                   |
 | Motivnavi OS公式ホームページ            | `chromium --app=https://motivnavi.enoki.xyz/ --no-first-run` |
 | 製作者情報 → ホームページを開く         | `chromium --app=https://enoki.xyz/ --no-first-run`           |
 | アップデートを確認                      | `motivnavi-updater`                                          |

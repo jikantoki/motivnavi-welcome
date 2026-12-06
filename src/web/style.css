@@ -88,7 +88,8 @@ img { -webkit-user-drag: none; }
 .hero {
   position: relative;
   flex: none;
-  height: clamp(200px, calc(40 * var(--vh)), 520px);
+  /* タイルを3行並べるので、ホームの見出しは画面の高さの3割に */
+  height: clamp(180px, calc(26 * var(--vh)), 420px);
   padding-top: clamp(8px, calc(2 * var(--vh)), 24px);
   padding-bottom: clamp(8px, calc(2 * var(--vh)), 24px);
   display: flex;
@@ -114,7 +115,7 @@ img { -webkit-user-drag: none; }
 
 .hero h1 {
   margin: 0;
-  font-size: clamp(28px, min(calc(5.2 * var(--vw)), calc(8.6 * var(--vh))), 76px);
+  font-size: clamp(28px, min(calc(5.2 * var(--vw)), calc(7 * var(--vh))), 76px);
   line-height: 1.12;
   font-weight: 800;
   letter-spacing: 0.01em;
@@ -134,8 +135,9 @@ img { -webkit-user-drag: none; }
 .tiles {
   flex: 1 0 auto;
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  grid-auto-rows: minmax(170px, 1fr);
+  /* 5列×3行（先頭の「何ができる？」は2列分の幅）。縦・狭い画面では下の @media で2列 */
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-auto-rows: minmax(120px, 1fr);
   gap: var(--gap);
   padding: 0 var(--pad) var(--pad);
 }
@@ -146,9 +148,9 @@ img { -webkit-user-drag: none; }
   flex-direction: column;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 12px;
+  gap: 8px;
   min-width: 0;
-  padding: clamp(14px, calc(1.6 * var(--vw)), 22px);
+  padding: clamp(12px, min(calc(1.6 * var(--vw)), calc(2.4 * var(--vh))), 22px);
   text-align: left;
   background: linear-gradient(160deg, rgba(34, 46, 84, 0.85), rgba(16, 23, 44, 0.85));
   border: 1px solid var(--line);
@@ -174,8 +176,8 @@ img { -webkit-user-drag: none; }
 
 .tile svg {
   flex: none;
-  width: clamp(32px, min(calc(3 * var(--vw)), calc(5.4 * var(--vh))), 52px);
-  height: clamp(32px, min(calc(3 * var(--vw)), calc(5.4 * var(--vh))), 52px);
+  width: clamp(28px, min(calc(3 * var(--vw)), calc(4.6 * var(--vh))), 52px);
+  height: clamp(28px, min(calc(3 * var(--vw)), calc(4.6 * var(--vh))), 52px);
   color: var(--accent);
   filter: drop-shadow(0 0 10px rgba(111, 214, 255, 0.45));
 }
@@ -188,7 +190,7 @@ img { -webkit-user-drag: none; }
 }
 
 .tile-label {
-  font-size: clamp(14px, min(calc(1.45 * var(--vw)), calc(3 * var(--vh))), 24px);
+  font-size: clamp(14px, min(calc(1.45 * var(--vw)), calc(2.5 * var(--vh))), 24px);
   font-weight: 700;
   line-height: 1.35;
 }
@@ -202,6 +204,8 @@ img { -webkit-user-drag: none; }
 /* 矢印だけが次の行に落ちないよう、改行しない空白でつなぐ */
 .tile-kind::after { content: "\00a0\00a0→"; }
 .tile[data-launch] .tile-kind::after { content: "\00a0\00a0↗"; }
+
+.tile-wide { grid-column: span 2; }
 
 .tile-app {
   background: linear-gradient(160deg, rgba(40, 70, 140, 0.9), rgba(18, 30, 66, 0.9));
@@ -462,6 +466,31 @@ img { -webkit-user-drag: none; }
   font-size: 13px;
   color: var(--muted);
 }
+
+/* スマホのGPS（Motivnavi Link）：入手用の QR コード */
+.qr-block {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, calc(3 * var(--vw)), 36px);
+  margin-top: 20px;
+  padding: clamp(18px, calc(2.4 * var(--vw)), 30px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.qr-block img {
+  flex: none;
+  width: clamp(140px, calc(16 * var(--vw)), 220px);
+  height: auto;
+  padding: 10px;
+  border-radius: 14px;
+  background: #fff;
+  image-rendering: pixelated;
+}
+.qr-block h3 { margin: 0 0 8px; font-size: clamp(17px, calc(1.8 * var(--vw)), 24px); }
+.qr-block p { margin: 0 0 8px; font-size: clamp(14px, calc(1.4 * var(--vw)), 18px); line-height: 1.75; color: #cdd8ef; }
+.qr-block .hint { margin: 0; text-align: left; }
+.link-actions { margin-top: 24px; }
 
 .steps {
   list-style: none;
@@ -775,6 +804,7 @@ img { -webkit-user-drag: none; }
   .hero { height: auto; min-height: clamp(200px, calc(32 * var(--vh)), 420px); }
   .hero-text { max-width: 100%; }
   .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: minmax(110px, auto); }
+  .tile-wide { grid-column: auto; }
   .tile { flex-direction: row; align-items: center; justify-content: flex-start; gap: 18px; }
   .tile-label { font-size: clamp(16px, calc(2.2 * var(--vw)), 22px); }
   .app-list { grid-template-columns: repeat(2, 1fr); }
@@ -785,7 +815,7 @@ img { -webkit-user-drag: none; }
   .feature-grid, .feature-grid-main, .app-list, .photos, .maker-sub { grid-template-columns: 1fr; }
   .maker-links { justify-content: center; }
   .qa-a { padding-left: 0; }
-  .lead, .maker-card { flex-direction: column; text-align: center; }
+  .lead, .maker-card, .qr-block { flex-direction: column; text-align: center; }
 }
 
 @media (max-height: 620px) and (orientation: landscape) {
