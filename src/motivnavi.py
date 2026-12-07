@@ -81,6 +81,18 @@ ACTIONS = {
         "name": "Caramel OSホームページ",
         "cmd": [CHROMIUM, "--app=https://caramelos.xyz/", "--no-first-run"],
     },
+    "nekoos": {
+        "name": "Neko OSホームページ",
+        "cmd": [CHROMIUM, "--app=https://nekoos.architectural-n.net/", "--no-first-run"],
+    },
+    "makimaki": {
+        "name": "マキマキさんのホームページ",
+        "cmd": [CHROMIUM, "--app=https://makimaki.co.uk/", "--no-first-run"],
+    },
+    "neruru": {
+        "name": "ねるるさんのホームページ",
+        "cmd": [CHROMIUM, "--app=https://architectural-n.net/", "--no-first-run"],
+    },
 }
 
 # 画面倍率の補正

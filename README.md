@@ -41,7 +41,7 @@ URLの `#media` などで開くタブを指定できます（以前のページ�
 
 ## ボタンと実行されるコマンド
 
-`src/motivnavi.py` の `ACTIONS` に登録されたコマンドだけを実行します（13種類）。画面側からは操作IDだけが送られるので、任意のコマンドが実行されることはありません。
+`src/motivnavi.py` の `ACTIONS` に登録されたコマンドだけを実行します（16種類）。画面側からは操作IDだけが送られるので、任意のコマンドが実行されることはありません。
 
 | ボタン                                  | コマンド                                                     |
 | --------------------------------------- | ------------------------------------------------------------ |
@@ -57,7 +57,10 @@ URLの `#media` などで開くタブを指定できます（以前のページ�
 | アップデートを確認                      | `motivnavi-updater`                                          |
 | About → X（@jikantoki）            | `chromium --app=https://x.com/jikantoki --no-first-run`      |
 | About → GitHub（jikantoki）        | `chromium --app=https://github.com/jikantoki --no-first-run` |
-| About → Caramel OSのホームページ   | `chromium --app=https://caramelos.xyz/ --no-first-run`       |
+| About → 関連プロジェクト → Caramel OS | `chromium --app=https://caramelos.xyz/ --no-first-run`     |
+| About → 関連プロジェクト → Neko OS | `chromium --app=https://nekoos.architectural-n.net/ --no-first-run` |
+| About → 制作協力者 → マキマキ      | `chromium --app=https://makimaki.co.uk/ --no-first-run`      |
+| About → 制作協力者 → ねるる        | `chromium --app=https://architectural-n.net/ --no-first-run` |
 
 コマンドが見つからない場合は、画面下にエラーメッセージを表示します。同じボタンを3秒以内に連打しても、二重には起動しません。
 

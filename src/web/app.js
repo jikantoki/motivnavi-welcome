@@ -130,7 +130,7 @@
 
   // 押した感触（タッチでも :active が効かない環境向け）
   document.addEventListener("pointerdown", (e) => {
-    const el = e.target.closest(".tab, .action, .cta");
+    const el = e.target.closest(".tab, .action, .cta, .contrib-link");
     if (!el) return;
     el.classList.add("is-pressed");
     const release = () => el.classList.remove("is-pressed");
