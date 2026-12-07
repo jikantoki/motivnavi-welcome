@@ -27,19 +27,28 @@
   updateViewportUnits();
   window.addEventListener("resize", updateViewportUnits);
 
-  /* ---------- 画面切り替え ---------- */
+  /* ---------- 画面切り替え（左のタブ → 右の内容） ---------- */
+  const DEFAULT_VIEW = "welcome";
+  // 以前のバージョンのページ名（#link など）で開かれたときの移動先
+  const ALIASES = { home: "welcome", link: "gps", install: "car", faq: "other", maker: "about" };
+  const tabs = [...document.querySelectorAll(".tab[data-open]")];
+  const content = document.querySelector(".content");
+
   function show(name) {
-    if (!views.has(name)) name = "home";
-    views.forEach((el, key) => {
-      const active = key === name;
-      el.classList.toggle("is-active", active);
-      if (active) el.scrollTop = 0;
+    name = ALIASES[name] || name;
+    if (!views.has(name)) name = DEFAULT_VIEW;
+    views.forEach((el, key) => el.classList.toggle("is-active", key === name));
+    tabs.forEach((tab) => {
+      const active = tab.dataset.open === name;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-selected", active ? "true" : "false");
     });
+    content.scrollTop = 0;
     closeLightbox();
   }
 
   function route() {
-    show(location.hash.replace(/^#/, "") || "home");
+    show(location.hash.replace(/^#/, "") || DEFAULT_VIEW);
   }
 
   function goHome() {
@@ -112,7 +121,8 @@
     if (target.hasAttribute("data-back")) return goHome();
     if (target.hasAttribute("data-zoom")) return openLightbox(target);
     if (target.dataset.open) {
-      location.hash = target.dataset.open;
+      if (location.hash.replace(/^#/, "") === target.dataset.open) route();
+      else location.hash = target.dataset.open;
       return;
     }
     if (target.dataset.launch) launch(target);
@@ -120,19 +130,20 @@
 
   // 押した感触（タッチでも :active が効かない環境向け）
   document.addEventListener("pointerdown", (e) => {
-    const tile = e.target.closest(".tile");
-    if (!tile) return;
-    tile.classList.add("is-pressed");
-    const release = () => tile.classList.remove("is-pressed");
+    const el = e.target.closest(".tab, .action, .cta");
+    if (!el) return;
+    el.classList.add("is-pressed");
+    const release = () => el.classList.remove("is-pressed");
     window.addEventListener("pointerup", release, { once: true });
     window.addEventListener("pointercancel", release, { once: true });
   });
 
   /* ---------- キーボード ---------- */
   document.addEventListener("keydown", (e) => {
-    if (e.key !== "Escape" && e.key !== "Backspace") return;
-    if (!lightbox.hidden) return closeLightbox();
-    if (location.hash) goHome();
+    if (!lightbox.hidden && (e.key === "Escape" || e.key === "Backspace")) return closeLightbox();
+    if (e.key === "Escape" || e.key === "Backspace") {
+      if (location.hash) goHome();
+    }
   });
 
   document.addEventListener("contextmenu", (e) => e.preventDefault());

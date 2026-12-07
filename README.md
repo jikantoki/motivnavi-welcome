@@ -1,6 +1,6 @@
 # Motivnavi OSへようこそ（motivnavi）
 
-Motivnavi OSのウェルカムアプリです。OSの紹介、タブレットを車に設置する方法、スマホのGPSを使う方法（Motivnavi Link）、よくある質問・既知の不具合、製作者情報を表示します。また、Linux Auto・Mediablue・Castify・Motivnavi Cast・レー探・Motivnavi Screentweaks・Surface Driver Installer・Motivnavi Updaterを起動できます。
+Motivnavi OSのウェルカムアプリです。画面の左にタブ、右に内容を表示します。タブは「ようこそ」「メディア」「GPS」「カーナビ向け設定」「その他」「About」の6つで、OSの紹介、タブレットを車に設置する方法、スマホのGPSを使う方法（Motivnavi Link）、よくある質問・既知の不具合、製作者情報・お問い合わせ先を表示します。また、Linux Auto・Mediablue・Castify・Motivnavi Cast・レー探・Motivnavi Screentweaks・Surface Driver Installer・Motivnavi Updaterを起動できます。
 
 紹介ページ：<https://motivnavi.enoki.xyz/welcome/>
 
@@ -26,6 +26,19 @@ motivnavi                       # 起動（アプリメニューの「Motivnavi 
 
 インストール先：`/usr/bin/motivnavi`、`/usr/share/motivnavi/`、`/usr/share/applications/xyz.enoki.motivnavi.desktop`
 
+## タブと内容
+
+| タブ             | 内容                                                                                   |
+| ---------------- | -------------------------------------------------------------------------------------- |
+| ようこそ         | Motivnavi OSで何ができるか（主な機能・車で使うための工夫・同梱アプリ・動作環境）       |
+| メディア         | Linux Auto・Mediablue・Castify・Motivnavi Castの起動                                    |
+| GPS              | レー探の起動、スマホのGPSを使う方法（Motivnavi LinkのQRコードと手順）                  |
+| カーナビ向け設定 | Motivnavi Screentweaksの起動、タブレットの車への設置方法                                |
+| その他           | Motivnavi Updater・Surface Driver Installerの起動、よくある質問・既知の不具合          |
+| About            | 製作者情報、お問い合わせ（X・GitHub）、ホームページ、制作協力者、関連プロジェクト      |
+
+URLの `#media` などで開くタブを指定できます（以前のページ名 `#link`・`#install`・`#faq`・`#maker` もそれぞれGPS・カーナビ向け設定・その他・Aboutに移動します）。縦長・幅の狭い画面では、タブを画面の上に横並びで表示します。
+
 ## ボタンと実行されるコマンド
 
 `src/motivnavi.py` の `ACTIONS` に登録されたコマンドだけを実行します（13種類）。画面側からは操作IDだけが送られるので、任意のコマンドが実行されることはありません。
@@ -36,15 +49,15 @@ motivnavi                       # 起動（アプリメニューの「Motivnavi 
 | Bluetoothで音楽・通話   | `mediablue`                                                  |
 | インターネットラジオを聞く              | `chromium --app=https://castify.enoki.xyz/ --no-first-run`   |
 | YouTubeを見る・スマホを映す             | `motivnavi-cast`                                             |
-| オービス警報を使う（スマホのGPSを使う → レー探を開く も同じ） | `linux-radar`                                  |
+| GPS → オービス警報を使う               | `linux-radar`                                                |
 | カーナビ向けに画面を設定する            | `motivnavi-screentweaks`                                     |
 | Surface用のドライバーを入れる | `surface-driver-installer`                                   |
-| Motivnavi OS公式ホームページ            | `chromium --app=https://motivnavi.enoki.xyz/ --no-first-run` |
-| 製作者情報 → ホームページを開く         | `chromium --app=https://enoki.xyz/ --no-first-run`           |
+| ようこそ／About → 公式ホームページ      | `chromium --app=https://motivnavi.enoki.xyz/ --no-first-run` |
+| About → エノキ電気のホームページ   | `chromium --app=https://enoki.xyz/ --no-first-run`           |
 | アップデートを確認                      | `motivnavi-updater`                                          |
-| 製作者情報 → X（@jikantoki）            | `chromium --app=https://x.com/jikantoki --no-first-run`      |
-| 製作者情報 → GitHub（jikantoki）        | `chromium --app=https://github.com/jikantoki --no-first-run` |
-| 製作者情報 → Caramel OSのホームページ   | `chromium --app=https://caramelos.xyz/ --no-first-run`       |
+| About → X（@jikantoki）            | `chromium --app=https://x.com/jikantoki --no-first-run`      |
+| About → GitHub（jikantoki）        | `chromium --app=https://github.com/jikantoki --no-first-run` |
+| About → Caramel OSのホームページ   | `chromium --app=https://caramelos.xyz/ --no-first-run`       |
 
 コマンドが見つからない場合は、画面下にエラーメッセージを表示します。同じボタンを3秒以内に連打しても、二重には起動しません。
 
@@ -62,4 +75,4 @@ OSの拡大率が125%・150%・200%などの端末でも、100%の端末と同�
 - `MOTIVNAVI_DEBUG=1 motivnavi` で起動すると、右クリックで開発者ツール（Web Inspector）が使え、JSのconsole出力と、適用した倍率（zoom）が端末に表示されます。
 - `src/web/index.html` は普通のブラウザでも開いて見た目を確認できます（アプリの起動はできません）。
 - WebKitGTKは 4.1 → 4.0 → 6.0（GTK4）の順に探します。
-- 戻る操作：「もどる」ボタン、Escキー、Backspaceキー
+- Escキー・Backspaceキーで「ようこそ」タブに戻ります。
