@@ -34,14 +34,14 @@ motivnavi                       # 起動（アプリメニューの「Motivnavi 
 | メディア         | Linux Auto・Mediablue・Castify・Motivnavi Castの起動                                    |
 | GPS              | レー探の起動、スマホのGPSを使う方法（Motivnavi LinkのQRコードと手順）                  |
 | カーナビ向け設定 | Motivnavi Screentweaksの起動、タブレットの車への設置方法                                |
-| その他           | Motivnavi Updater・Surface Driver Installerの起動、よくある質問・既知の不具合          |
+| その他           | Motivnavi Updater・Surface Driver Installer・スワップマネージャーの起動、よくある質問・既知の不具合 |
 | About            | 製作者情報、お問い合わせ（X・GitHub）、ホームページ、制作協力者、関連プロジェクト      |
 
 URLの `#media` などで開くタブを指定できます（以前のページ名 `#link`・`#install`・`#faq`・`#maker` もそれぞれGPS・カーナビ向け設定・その他・Aboutに移動します）。縦長・幅の狭い画面では、タブを画面の上に横並びで表示します。
 
 ## ボタンと実行されるコマンド
 
-`src/motivnavi.py` の `ACTIONS` に登録されたコマンドだけを実行します（16種類）。画面側からは操作IDだけが送られるので、任意のコマンドが実行されることはありません。
+`src/motivnavi.py` の `ACTIONS` に登録されたコマンドだけを実行します（17種類）。画面側からは操作IDだけが送られるので、任意のコマンドが実行されることはありません。
 
 | ボタン                                  | コマンド                                                     |
 | --------------------------------------- | ------------------------------------------------------------ |
@@ -52,6 +52,7 @@ URLの `#media` などで開くタブを指定できます（以前のページ�
 | GPS → オービス警報を使う               | `linux-radar`                                                |
 | カーナビ向けに画面を設定する            | `motivnavi-screentweaks`                                     |
 | Surface用のドライバーを入れる | `surface-driver-installer`                                   |
+| スワップの容量を変える | `swap-manager`                                               |
 | ようこそ／About → 公式ホームページ      | `chromium --app=https://motivnavi.enoki.xyz/ --no-first-run` |
 | About → エノキ電気のホームページ   | `chromium --app=https://enoki.xyz/ --no-first-run`           |
 | アップデートを確認                      | `motivnavi-updater`                                          |

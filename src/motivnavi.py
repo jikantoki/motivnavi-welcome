@@ -57,6 +57,10 @@ ACTIONS = {
         "name": "Surface Driver Installer",
         "cmd": ["surface-driver-installer"],
     },
+    "swap": {
+        "name": "スワップマネージャー",
+        "cmd": ["swap-manager"],
+    },
     "homepage": {
         "name": "Motivnavi OS公式ホームページ",
         "cmd": [CHROMIUM, "--app=https://motivnavi.enoki.xyz/", "--no-first-run"],
